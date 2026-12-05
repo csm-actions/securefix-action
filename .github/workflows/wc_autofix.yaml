@@ -45,7 +45,7 @@ jobs:
         with:
           ref: ${{github.event.pull_request.head.sha}}
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .node-version
       - uses: suzuki-shunsuke/download-npm-package-action/restore@v0.0.4
