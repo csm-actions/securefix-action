@@ -121,8 +121,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.596.0/registry.yaml",
-      "checksum": "6BA12426C6B8A03CDF60963E23BD6782DC660B68DDF4CCCC072B3F973D0DC4B3",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.603.0/registry.yaml",
+      "checksum": "9EBB2E02A3AC8B34C765C7EB839D9C69544B6405A77B6A4769888D99FA403BAF",
       "algorithm": "sha256"
     }
   ]
