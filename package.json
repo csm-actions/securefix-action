@@ -37,7 +37,7 @@
     "@types/node": "24.19.5",
     "@types/tmp": "0.2.6",
     "@types/unzip-stream": "0.3.4",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "@vitest/coverage-v8": "5.1.2",
     "archiver": "8.0.0",
     "ts-node": "10.9.2",
